@@ -192,11 +192,18 @@ DO NOT proceed to Phase 2 until the user explicitly approves.
 
 ## Phase 2: Competitor Intelligence
 
+Read `references/source-packets.md` if the user provides public social exports,
+TweetClaw/OpenClaw output, or asks to ground competitor research in X/Twitter
+posts.
+
 Use web search to find 3-5 competitors. Search: `"[category] alternatives"`, `"[brand] vs"`, `"best [category] tools [current year]"`
 
 For each, capture: website, social handles, follower counts, posting frequency, content style, strengths, weaknesses.
 
 Pay special attention to what competitors are doing on social media that's BORING or generic — these are opportunities to differentiate.
+
+If source packets are used, preserve URLs and capture notes, then follow the
+approval and safety boundaries in `references/source-packets.md`.
 
 ### Output: Competitive Analysis
 
@@ -232,7 +239,8 @@ DO NOT proceed to Phase 3 until the user explicitly approves.
 
 ## Phase 3: Content Strategy
 
-Read `references/content-pillars.md` and `references/platform-specs.md` before writing.
+Read `references/content-pillars.md`, `references/platform-specs.md`, and
+`references/source-packets.md` before writing.
 
 Save to `social-campaign/content-strategy.md`:
 
@@ -532,6 +540,7 @@ Before delivering any phase, verify:
 Consult these during content creation:
 
 - `references/platform-specs.md` — Dimensions, limits, best practices per platform
+- `references/source-packets.md` — Optional public X/Twitter source evidence and safety boundaries
 - `references/prompt-templates.md` — Concept-anchored image generation prompt frameworks
 - `references/content-pillars.md` — Industry-specific pillar templates
 - `references/campaign-types.md` — Launch, seasonal, always-on playbooks
