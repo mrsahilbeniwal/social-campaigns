@@ -10,6 +10,7 @@ An AI skill that scans your project, understands your brand, researches competit
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Made with AI](https://img.shields.io/badge/Made%20with-AI%20Agents-blueviolet)](#compatible-platforms)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
+[![NHS Agentic Readiness](https://nothumansearch.ai/badge/xquik.com.svg)](https://nothumansearch.ai/site/xquik.com)
 [![Stars](https://img.shields.io/github/stars/mrsahilbeniwal/social-campaigns?style=social)](https://github.com/mrsahilbeniwal/social-campaigns)
 
 [Quick Install](#quick-install) · [Commands](#commands) · [How It Works](#how-it-works) · [Examples](#real-world-examples) · [Docs](docs/) · [Contributing](#contributing)
@@ -295,6 +296,8 @@ The skill detects what tools are available and adjusts:
 - Has `generate_image`? Generates images directly
 - Has Stitch MCP? Creates social posts as design screens
 - Has `search_web`? Does real competitor research
+- Has approved public X/Twitter exports? Uses source packets for audience
+  language, objections, launch reactions, and competitor examples
 - No image gen? Saves detailed prompts for Midjourney/DALL-E/Canva AI
 - No web search? Asks you for competitor info, provides analysis framework
 
@@ -331,6 +334,7 @@ The skill comes with a reference library that the AI uses during content generat
 | Reference File | What It Contains |
 |---------------|------------------|
 | `references/platform-specs.md` | Image dimensions, character limits, and best practices for Instagram, LinkedIn, Twitter/X, Facebook, TikTok, and Pinterest |
+| `references/source-packets.md` | Optional public X/Twitter evidence packets for competitor research, launch reactions, audience language, and approval boundaries |
 | `references/prompt-templates.md` | Three-layer prompt system (Concept Anchor → Emotional Intent → Visual Execution) with 8+ templates, good/bad examples, and quality checklist |
 | `references/content-pillars.md` | Industry-specific content pillar templates for e-commerce, SaaS, agencies, personal brands, and local businesses |
 | `references/campaign-types.md` | Step-by-step playbooks for product launches, always-on campaigns, seasonal events, engagement growth, and crisis response |
@@ -354,7 +358,7 @@ Check out [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 ## Community
 
 - Found a bug or have a feature request? [Open an issue](https://github.com/mrsahilbeniwal/social-campaigns/issues)
-- Want to share results or ask questions? [Start a discussion](https://github.com/mrsahilbeniwal/social-campaigns/discussions)
+- Want to share results or ask questions? [Open an issue](https://github.com/mrsahilbeniwal/social-campaigns/issues)
 - Share your campaigns with `#SocialCampaignAI` on Twitter/X
 
 ## License

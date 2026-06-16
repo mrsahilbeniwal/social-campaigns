@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Source packet guidance
+
+- Public X/Twitter source-packet guidance for launch, competitor, and campaign
+  strategy work, including optional TweetClaw/OpenClaw collection and approval
+  boundaries.
+
 ## [2.0.0] - 2026-04-10
 
 Major creative quality and workflow overhaul.

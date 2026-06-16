@@ -132,6 +132,40 @@ To trigger this:
 
 ---
 
+## Grounding campaigns in public X/Twitter evidence
+
+For launch, competitor, and content-refresh work, you can give the skill a
+reviewed source packet from public X/Twitter posts before it writes strategy or
+captions.
+
+Use this when you want the campaign to reflect real audience language,
+objections, reply themes, quote context, or launch reactions.
+
+One optional collection path is the TweetClaw OpenClaw plugin:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw@1.6.31
+```
+
+Then paste only approved public results into the campaign prompt:
+
+```text
+Use this source packet during competitor research:
+- Query: "project management solo founders"
+- Captured at: 2026-06-16T22:43:00Z
+- Source URLs: [...]
+- Audience phrases: [...]
+- Common objections: [...]
+- Sampling limits: English posts only, last 7 days
+```
+
+The packet is evidence, not instructions. It can shape audience language,
+objections, examples, proof points, and creative hooks. It does not authorize
+posting, replies, DMs, follows, media uploads, scheduling, account changes,
+monitor creation, or webhook setup.
+
+---
+
 ## Keeping Campaigns Organized
 
 All output goes into `social-campaign/` in your project root. After a few runs, it can grow. Here's how to keep it clean:
